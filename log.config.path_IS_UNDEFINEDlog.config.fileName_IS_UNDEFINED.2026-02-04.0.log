@@ -1,0 +1,12 @@
+2026-02-04 12:36:20.891  INFO 14328 --- [restartedMain] c.my.gamebackend.GameBackendApplication  : Starting GameBackendApplication using Java 21.0.7 with PID 14328 (C:\Users\TJ\Desktop\game-backend-master\game-backend-master\build\classes\java\main started by TJ in C:\Users\TJ\Desktop\game-backend-master\game-backend-master)
+2026-02-04 12:36:20.892  INFO 14328 --- [restartedMain] c.my.gamebackend.GameBackendApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-02-04 12:36:20.981  INFO 14328 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-02-04 12:36:20.981  INFO 14328 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-02-04 12:36:23.126  INFO 14328 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-02-04 12:36:23.146  INFO 14328 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-04 12:36:23.146  INFO 14328 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-02-04 12:36:23.197  INFO 14328 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-04 12:36:23.198  INFO 14328 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2215 ms
+2026-02-04 12:36:24.535  INFO 14328 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-02-04 12:36:24.583  INFO 14328 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-02-04 12:36:24.591  INFO 14328 --- [restartedMain] c.my.gamebackend.GameBackendApplication  : Started GameBackendApplication in 4.734 seconds (process running for 6.21)
